@@ -68,8 +68,8 @@
         "cd build;make -j$FLATPAK_BUILDER_N_JOBS PREFIX=/app",
         "cd build; install -Dm755 nestopia /app/share/nestopia/",
         "mkdir /app/bin/",
-        "echo /app/share/nestopia/nestopia > /app/bin/nestopia",
-        "chmod +x /app/bin/nestopia"
+        "echo /app/share/nestopia/nestopia > /app/bin/nestopia-jg",
+        "chmod +x /app/bin/nestopia-jg"
       ],
       "sources": [
         {
