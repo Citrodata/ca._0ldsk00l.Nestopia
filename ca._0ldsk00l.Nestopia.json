@@ -37,6 +37,7 @@
       "buildsystem": "simple",
       "build-commands": [
         "install -Dm644 nestopia-jg.desktop -t /app/share/applications/",
+        "desktop-file-edit /app/share/applications/nestopia-jg.desktop --set-key=NoDisplay --set-value=false", 
         "install -Dm644 icons/nestopia256.png -t /app/share/icons/hicolor/256x256/apps/",
         "mv /app/share/icons/hicolor/256x256/apps/nestopia256.png /app/share/icons/hicolor/256x256/apps/nestopia.png",
         "ENABLE_STATIC_JG=1 make -j$FLATPAK_BUILDER_N_JOBS PREFIX=/app",
